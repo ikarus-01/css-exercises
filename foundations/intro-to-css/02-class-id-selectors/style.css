@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+.odd {
+    background-color: hsla(0, 53%, 70%, 0.851);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#two {
+    color: rgb(13, 13, 150);
+    font-size: 32px;
+}
+
+.odd.three {
+    font-size: 24px;
+}
+
+#four {
+    background-color: hsl(120, 56%, 65%);
+    font-size: 24px;
+    font-weight: bold;
+}
