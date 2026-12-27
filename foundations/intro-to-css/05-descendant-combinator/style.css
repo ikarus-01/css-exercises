@@ -1,1 +1,6 @@
-/* Add CSS Styling */
+.container p {
+    background-color: hsla(60, 90%, 49%, 0.711);
+    color: hsl(0, 96%, 32%);
+    font-size: 20px;
+    text-align: center;
+}
